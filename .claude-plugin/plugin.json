@@ -1,0 +1,23 @@
+{
+  "name": "wapl-grading",
+  "version": "0.1.0",
+  "description": "원광대학교 와플(WAFFLE-i, lxp.wku.ac.kr) LMS의 CBT 시험 채점·피드백 자동화. 서술형/단답형 부분점수 채점, 객관식 자동채점 합산, 점수저장, 학생별 감점 사유 피드백 쪽지 발송까지 단일 플러그인에서 지원. 학기·과목·시험종류 무관하게 동일 절차로 동작.",
+  "author": {
+    "name": "임정태",
+    "url": "https://lxp.wku.ac.kr"
+  },
+  "keywords": [
+    "wapl",
+    "waffle",
+    "wonkwang",
+    "원광대",
+    "cbt",
+    "exam",
+    "grading",
+    "essay",
+    "lms",
+    "korean-medicine",
+    "한의대"
+  ],
+  "license": "MIT"
+}
